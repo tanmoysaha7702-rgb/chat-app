@@ -1,0 +1,164 @@
+#navbar img {
+    height: 100px;
+    width: 100px;
+    display: block;
+    margin: auto;
+
+}
+
+.container {
+    max-width: 755px;
+    margin: auto;
+    height: 60vh;
+    padding: 33px;
+    overflow-y: auto;
+    margin-bottom: 23px;
+    border: 5px solid black;
+    border-radius: 20px;
+    background: url("istockphoto-2194638526-612x612.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+
+
+.message {
+    width: 34%;
+    background-color: rgb(223, 215, 215);
+    margin-left: 20px;
+    padding: 10px;
+    margin: 17px 12px;
+    border: 2px solid black;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.right {
+    float: right;
+    clear: both;
+}
+
+.left {
+    float: left;
+    clear: both;
+}
+#send-container{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+#messageInp{
+    width: 40%;
+    border: 2px solid black;
+    height: 30px;
+    border-radius: 10px;
+     resize: none;       
+    overflow-y: auto; 
+}
+.btn{
+    cursor: pointer;
+    border: 2px solid black;
+    height: 30px;
+    width: 50px;
+    border-radius: 6px;
+}
+#startChat{
+   cursor: pointer;
+    border: 2px solid black;
+    height: 20px;
+    width: 80px;
+    border-radius: 6px;
+    margin-top: 20px;
+
+}
+
+#startChat:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+
+ body{
+    background-image: linear-gradient(#11998E, #38EF7D);
+    height: 120vh;
+
+} 
+
+h1{
+    text-align: center;
+    font-size: 1.5em;
+    color:  #F5F5DC;
+    font-style: italic;
+}
+
+
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+}
+
+#nameInp{
+   width: 20%;
+   height: 20px;
+   border-radius: 10px;
+   border: 4px solid rgb(117, 113, 113);
+}
+.btn1{
+    height: 20px;
+    border-radius: 10px;
+}
+
+.btn1:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+.right{
+    background-color: aqua;
+}
+.left{
+    background-color: burlywood;
+}
+
+@media (max-width: 682px) {
+    body{
+        background-color: rebeccapurple;
+    }
+    #messageInp{
+       width: 50%;
+    }
+    .message{
+        width: 74%;
+    }
+    .container{
+        height: 400px;
+    }
+    .left{
+        align-self: flex-start;
+        margin-left: -10px;
+    }
+    .right{
+        margin-right: -10px;
+    }
+    #send-container{
+    
+    gap: 10px;
+}
+
+#nameInp{
+   width: 40%;
+   height: 20px;
+   border-radius: 10px;
+   border: 4px solid rgb(117, 113, 113);
+}
+
+}
+@media (max-width: 271px) {
+    .message{
+        width: 80%;
+    }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clone Chat App</title>
+    <script>
+    document.write('<script src="' + location.protocol + '//' + location.hostname + ':8000/socket.io/socket.io.js"><\/script>');
+</script>
+    <script defer src="client.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <img src="chat-bubbles.png">
+        <h1>Welcome To Clone Chat</h1>
+    </nav>
+    <div class="container">
+             <!-- <div class=" message right">Tanmoy: "Hey How Are You"</div>
+        <div class="message left">Rohan: "I am Fine"</div>  -->
+    </div>
+    <div class="send">
+          <div class="form" id="join-container">
+        <input type="text" id="nameInp" placeholder="Enter your name" autocomplete="off">
+        <button class="btn1" id="joinBtn" type="button">Join Now</button>
+    </div>
+        <form action="#" id="send-container">
+            <input type="text" name="messageInp" id ="messageInp">
+            <button class="btn" type="submit">➤</button>
+        </form>
+    </div>
+</body>
+</html>
